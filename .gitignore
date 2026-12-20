@@ -1,0 +1,6 @@
+build/
+bin/
+*.obj
+*.exp
+*.lib
+*.pdb
