@@ -41,6 +41,18 @@ The hook is removed cleanly when the plugin is unloaded.
 
 Delete `IncreasedStashBagSize.asi` from the `mods` folder.
 
+## Support
+
+Discord: **`_peron`**
+
+If you need help, send me on Discord:
+
+- The mod version and what happened (what you expected vs. what the game did).
+- Your GTA VI build and loader: VODKA / VIctory / larp + ViceHook version.
+- The files `IncreasedStashBagSize.log` and `ViceHook.log` from your `mods` folder.
+- A list of your other `.asi` plugins (especially VIUltimate or anything else that hooks the game).
+- A screenshot or short clip and the steps to reproduce the issue.
+
 ## Build
 
 Requirements: Visual Studio Build Tools with the Desktop development with C++ workload.
