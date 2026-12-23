@@ -54,3 +54,7 @@ Live test with 94 marked bills and 8 jewelry items in one stash bag: `screenshot
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Compatibility note (v1.1)
+
+Uses ViceHook `hookInstall` directly on the stash-bag loot tag-lookup handler, so it can coexist with VIUltimate and other plugins that patch the VM dispatch site. Writes `IncreasedStashBagSize.log` next to the plugin with install status. Requires ViceHook 0.28.1 or newer.

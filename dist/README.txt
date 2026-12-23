@@ -31,3 +31,7 @@ Delete IncreasedStashBagSize.asi from the mods folder.
 Notes
 -----
 The mod changes how the game classifies loot when it calculates stash-bag capacity. Item values and selling are not modified.
+
+## Compatibility note (v1.1)
+
+This version hooks the loot tag-lookup handler directly with ViceHook hookInstall instead of patching the shared VM native-dispatch site/code cave. It can run alongside VIUltimate and other ViceHook plugins. The plugin writes `IncreasedStashBagSize.log` in the mods folder with the hook status. Requires ViceHook 0.28.1 or newer (for hookInstall).
